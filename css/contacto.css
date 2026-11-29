@@ -48,3 +48,6 @@ footer {
     display: flex;
     align-items: center;
 }
+label {
+    color: black;
+}
