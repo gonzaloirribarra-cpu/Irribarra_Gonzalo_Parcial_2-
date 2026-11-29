@@ -1,22 +1,36 @@
-body{
-    background-color: black;
+html, body {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
 }
 
-h1{
-    text-align: center;
-    color: white;
-    font-family: "Momo Trust Display", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-}   
-
-.catalogo {
+body {
+    background-image: url(../imagenes/fondo.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: center;
+    align-items: center;
 }
 
-.confir {
-    width: 100%;
+.tarjeta-confirmacion {
+    background-color: rgba(0, 0, 0, 0.9);
+    color: white;
+    padding: 40px;
+    border-radius: 12px;
     text-align: center;
-    object-fit: cover;
+    max-width: 500px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+    font-family: sans-serif;
+}
+
+.boton-volver {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #2e7d32;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
 }
