@@ -5,49 +5,44 @@ body {
 }
 
 main {
-    flex: auto;  
+     flex: 1;
+    background-color: #B85C38; 
 }
 
 form {
     width: 100%;
-    max-width: 400px;
-    margin: 40px auto;
+    max-width: 520px;
+    margin: 20px auto;
     padding: 24px;
-    background-color: #ffffff;
-    border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    font-family: Arial, sans-serif;
-    margin-bottom: 16px;
     display: flex;
     flex-direction: column;
+    gap: 10px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .18);
+    color: #222;
 }
 
-h1 {
-    text-align: center;
-    font-family: "Momo Trust Display", sans-serif;
-    font-weight: 400;
-    font-style: normal;
+form label {
+    color: #222;
+    font-weight: 600;
 }
 
-main {
-    background-color: white;
-    padding: 30px;
-    color: #F0EAE0;
+form input,
+form textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font: inherit;
 }
 
-header {
-    background-color: #F0EAE0;
-    padding: 5px;
-    color: #B85C38;
+form textarea {
+    min-height: 130px;
+    resize: vertical;
 }
 
-footer {
-    background-color: oklab(97.352% 0.01235 0.00375);
-    padding: 5px;
-    color: #B85C38;
-    display: flex;
-    align-items: center;
-}
-label {
-    color: black;
+form button {
+    align-self: flex-start;
+    margin-top: 8px;
 }
